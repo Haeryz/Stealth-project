@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102128"/>
+      <stop offset="1" stop-color="#0C1417"/>
+    </linearGradient>
+    <radialGradient id="heat" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(832 240) rotate(154.8) scale(312.7 205.9)">
+      <stop stop-color="#FF5D3D" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FF5D3D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="44" y="46" width="1112" height="538" rx="22" fill="#112028" stroke="#5F8C7A" stroke-opacity="0.6"/>
+  <rect x="72" y="80" width="742" height="472" rx="16" fill="#0B171C" stroke="#5F8C7A" stroke-opacity="0.45"/>
+  <circle cx="812" cy="246" r="160" fill="url(#heat)"/>
+  <circle cx="367" cy="311" r="125" fill="#45C4C6" fill-opacity="0.2"/>
+  <g opacity="0.28" stroke="#86BBA8" stroke-width="1">
+    <path d="M72 160H814"/>
+    <path d="M72 232H814"/>
+    <path d="M72 304H814"/>
+    <path d="M72 376H814"/>
+    <path d="M72 448H814"/>
+    <path d="M150 80V552"/>
+    <path d="M260 80V552"/>
+    <path d="M370 80V552"/>
+    <path d="M480 80V552"/>
+    <path d="M590 80V552"/>
+    <path d="M700 80V552"/>
+  </g>
+  <text x="856" y="188" fill="#45C4C6" font-family="Arial, sans-serif" font-size="20" letter-spacing="4">STEALTH GEOINT GRID</text>
+  <text x="856" y="246" fill="#E7F5E1" font-family="Arial, sans-serif" font-size="54" font-weight="700">REAL-TIME</text>
+  <text x="856" y="306" fill="#E7F5E1" font-family="Arial, sans-serif" font-size="54" font-weight="700">WAR RADAR</text>
+  <text x="856" y="362" fill="#B9D7CB" font-family="Arial, sans-serif" font-size="24">X-only signal ingestion</text>
+  <text x="856" y="396" fill="#B9D7CB" font-family="Arial, sans-serif" font-size="24">Dynamic topic extraction</text>
+  <text x="856" y="430" fill="#B9D7CB" font-family="Arial, sans-serif" font-size="24">Global tactical heat map</text>
+  <rect x="856" y="470" width="290" height="54" rx="11" fill="#FF5D3D"/>
+  <text x="1001" y="504" fill="#101414" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">LIVE NOW</text>
+</svg>
